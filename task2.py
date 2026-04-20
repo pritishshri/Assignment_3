@@ -1,19 +1,15 @@
-import math as m
+import math
 
-# Taking number as user input
 num = int(input("Enter a number: "))
 
-# Printing square root
 if num >= 0:
-    print(f"Square root: {m.sqrt(num)}")
+    print(f"Square root: {math.sqrt(num)}")
 else:
-    print(f"Number should be positive to calculate the square root")
+    print("Number should be positive to calculate the square root.")
 
-# Printing logarithm
 if num > 0:
-    print(f"Logarithm: {m.log(num)}")
+    print(f"Logarithm: {math.log(num)}")
 else:
-    print(f"Number should be greater than 0 to calculate the logarithm.")
+    print("Number should be greater than 0 to calculate the logarithm.")
 
-# Printing sine
-print(f"Sine: {m.sin(num)}")
+print(f"Sine: {math.sin(num)}")
